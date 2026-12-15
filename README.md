@@ -2,14 +2,25 @@
 
 Windows 繁體中文修改器，支援離線編輯世界存檔，也可用隔離的遊戲副本進行即時修改。適用於 Steam **Build 25365143**。啟動時會核對原版遊戲組件，版本不符時會停止載入。
 
+## 下載與執行
+
+**[下載 Windows x64 免安裝版（ZIP）](https://github.com/reaganfue/stickman-strikes-editor/releases/download/v1.0.0-preview.1/StickmanStrikes-v1.0.0-preview.1-win-x64.zip)**　·　[v1.0.0-preview.1 版本說明與校驗碼](https://github.com/reaganfue/stickman-strikes-editor/releases/tag/v1.0.0-preview.1)
+
+壓縮檔已包含 .NET 執行環境，無須安裝 SDK 或自行建置。請先安裝相符版本的原版遊戲。
+
+1. 對下載的 ZIP 按右鍵，選擇「全部解壓縮」。請保留解壓後的所有檔案。
+2. 進入解壓後的資料夾，雙擊 **`StickmanStrikes.exe`**。請將 `StickmanStrikes.Live.dll` 留在執行檔旁邊。
+3. 若出現資料夾選擇視窗，選取含有 `speak.exe` 的原版遊戲目錄。若世界清單為空，按「選資料夾」指定含有 `world_*.dat` 的存檔目錄。
+
+如果解壓後只看到 `Launch.cmd` 和原始碼，請改用上方的免安裝版下載連結。
+
 > 第一次使用，建議先關閉遊戲、等候雲端同步完成，再把整個存檔資料夾複製到另一處。離線編輯時可先用「另存副本」檢查結果。
 
-## 從原始碼啟動
+## 從原始碼啟動（開發者選用）
 
 1. 準備 Windows x64、已安裝的原版遊戲及 [.NET 8 SDK x64](https://dotnet.microsoft.com/download/dotnet/8.0)。首次建置需要從 NuGet 還原套件。
 2. [下載主分支 ZIP](https://github.com/reaganfue/stickman-strikes-editor/archive/refs/heads/main.zip) 並完整解壓縮，開啟含有 `Launch.cmd` 的資料夾。
 3. 雙擊 **`Launch.cmd`**。建置完成後會自動開啟修改器，之後可直接執行同一層的 **`StickmanStrikes.exe`**。請將 `StickmanStrikes.Live.dll` 和 `ThirdPartyNotices.txt` 留在旁邊。更新原始碼後，關閉修改器並再執行一次 `Launch.cmd`。
-4. 如果出現資料夾選擇視窗，請指定含有 `speak.exe` 的原版遊戲目錄。若世界清單為空，按「選資料夾」指定含有 `world_*.dat` 的存檔目錄。
 
 也可以在 PowerShell 依序傳入遊戲和存檔目錄。請按實際位置修改路徑。
 
