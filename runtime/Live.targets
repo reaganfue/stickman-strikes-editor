@@ -1,0 +1,14 @@
+<Project>
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)StickmanStrikes.Live.csproj"
+                      ReferenceOutputAssembly="false"
+                      SkipGetTargetFrameworkProperties="true"
+                      GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained" />
+    <Compile Include="$(MSBuildThisFileDirectory)LiveWire.cs" Link="Realtime/LiveWire.cs" />
+    <None Include="$(MSBuildThisFileDirectory)bin/$(Configuration)/netstandard2.1/StickmanStrikes.Live.dll"
+          Link="StickmanStrikes.Live.dll"
+          ExcludeFromSingleFile="true"
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

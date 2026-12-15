@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0-preview.1</Version>
+    <Product>火柴人征戰異世界修改器</Product>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="StickmanStrikes.Tests" />
+    <PackageReference Include="Mono.Cecil" Version="0.11.6" />
+    <None Update="ThirdPartyNotices.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Import Project="../runtime/Live.targets" />
+</Project>

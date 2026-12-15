@@ -1,0 +1,11 @@
+bin/
+obj/
+artifacts/
+*.user
+*.dat
+*.log
+.vs/
+/StickmanStrikes.exe
+/StickmanStrikes.Live.dll
+/ThirdPartyNotices.txt
+/DevelopmentPlan.md
