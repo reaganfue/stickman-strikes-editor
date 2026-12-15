@@ -20,7 +20,8 @@ Windows 繁體中文修改器，支援離線編輯世界存檔，也可用隔離
 
 1. 準備 Windows x64、已安裝的原版遊戲及 [.NET 8 SDK x64](https://dotnet.microsoft.com/download/dotnet/8.0)。首次建置需要從 NuGet 還原套件。
 2. [下載主分支 ZIP](https://github.com/reaganfue/stickman-strikes-editor/archive/refs/heads/main.zip) 並完整解壓縮，開啟含有 `Launch.cmd` 的資料夾。
-3. 雙擊 **`Launch.cmd`**。建置完成後會自動開啟修改器，之後可直接執行同一層的 **`StickmanStrikes.exe`**。請將 `StickmanStrikes.Live.dll` 和 `ThirdPartyNotices.txt` 留在旁邊。更新原始碼後，關閉修改器並再執行一次 `Launch.cmd`。
+3. 雙擊 **`Launch.cmd`**。同一層已有 `StickmanStrikes.exe` 和 `StickmanStrikes.Live.dll` 時會直接啟動，任一檔案缺少時才會建置。請將 `ThirdPartyNotices.txt` 留在旁邊。
+4. 更新原始碼後若要套用新版，請先關閉修改器，將舊的 `StickmanStrikes.exe` 移出專案資料夾，再執行 `Launch.cmd` 重新建置。
 
 也可以在 PowerShell 依序傳入遊戲和存檔目錄。請按實際位置修改路徑。
 
